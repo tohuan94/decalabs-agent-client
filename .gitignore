@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Private sensitive data (KHÔNG ĐƯỢC UP LÊN GITHUB)
+keys.txt
+wallets.txt
+proxies.txt
+accounts.json
+.env
+*.xlsx
+
+# Logs
+*.log
+npm-debug.log*
